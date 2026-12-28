@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "tensor-forge"
+message: "If you use tensor-forge in research or benchmarks, please cite it using this metadata."
+type: software
+authors:
+  - given-names: Subrat
+    family-names: Sahu
+    email: subratsahu195@gmail.com
+    orcid: "https://orcid.org/0009-0003-4409-1389"
+repository-code: "https://github.com/Senku-exe/tensor-forge"
+url: "https://senku-exe.github.io/#tensor-forge"
+version: "0.1.0"
+license: MIT
